@@ -1014,8 +1014,6 @@ setInterval(updateInfoClock, 1000);
     card.classList.remove('zoomed');
   });
 })();
-<<<<<<< HEAD
-=======
 
 
 /* ===== SERVICE LETTER (embedded PDF, opens in a new tab) ===== */
@@ -1096,4 +1094,3 @@ function openServiceLetter(e) {
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAll);
   else initAll();
 })();
->>>>>>> bead36a (Update portfolio website design and functionality)
