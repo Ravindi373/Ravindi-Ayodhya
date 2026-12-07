@@ -580,6 +580,18 @@ body.admin-mode .add-cert-btn { display: inline-flex; align-items: center; gap: 
 .exp-desc-list { font-size: 14.5px; color: var(--text2); line-height: 1.7; margin: 0.55rem 0 0; padding-left: 1.2rem; text-align: left; }
 .exp-desc-list li { margin-bottom: 0.3rem; }
 .exp-desc-list li:last-child { margin-bottom: 0; }
+.exp-doc-btn {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 0.9rem;
+  padding: 7px 16px; font-family: 'DM Sans', sans-serif; font-size: 13px;
+  color: var(--accent); background: transparent; border: 1px solid var(--accent);
+  border-radius: var(--radius); text-decoration: none; transition: all var(--tr);
+}
+.exp-doc-btn:hover { background: var(--accent); color: #fff; transform: translateY(-1px); }
+.exp-doc-btn .pdf-ico { width: 22px; height: 22px; flex-shrink: 0; }
+.exp-doc-btn .pdf-gap { stroke: var(--bg); }
+.exp-doc-btn .pdf-txt { fill: var(--bg); }
+.exp-doc-btn:hover .pdf-gap { stroke: var(--accent); }
+.exp-doc-btn:hover .pdf-txt { fill: var(--accent); }
 .add-exp-btn { display: none; background: none; border: 1px dashed var(--border); color: var(--text3); padding: 6px 12px; cursor: pointer; font-family: 'DM Sans', sans-serif; font-size: 13px; margin-left: 44px; margin-top: 0.4rem; transition: all var(--tr); border-radius: 6px; }
 body.admin-mode .add-exp-btn { display: block; }
 .add-exp-btn:hover { border-color: var(--accent); color: var(--accent); }
@@ -1194,6 +1206,10 @@ input[type="button"],
 .del-chip,
 .edu-item,
 .exp-card,
+<<<<<<< HEAD
+=======
+.exp-doc-btn,
+>>>>>>> bead36a (Update portfolio website design and functionality)
 .hamburger,
 .tab-btn,
 .theme-toggle,
@@ -1202,3 +1218,49 @@ body.admin-mode .img-zone { cursor: var(--cur-hand); }
 input, textarea, [contenteditable="true"] { cursor: text; }
 input[type="checkbox"], input[type="radio"], input[type="submit"], input[type="button"] { cursor: var(--cur-hand); }
 
+<<<<<<< HEAD
+=======
+
+/* ===== EXPERIENCE TIMELINE: icons + scroll animation ===== */
+:is(#expTimeline, #leadershipTimeline) { --exp-progress: 0px; }
+:is(#expTimeline, #leadershipTimeline) .exp-dot {
+  width: 28px; height: 28px; border: 2px solid currentColor; border-radius: 50%;
+  background: var(--bg2); color: var(--accent);
+  transition: color .45s ease, transform .45s cubic-bezier(.34,1.56,.64,1), box-shadow .45s ease;
+}
+:is(#expTimeline, #leadershipTimeline) .exp-dot::after {
+  content: '\f0b1'; font-family: 'Font Awesome 6 Free'; font-weight: 900;
+  font-size: 12px; line-height: 1; width: auto; height: auto;
+  border-radius: 0; background: none; color: inherit;
+}
+:is(#expTimeline, #leadershipTimeline) .exp-dot.ico-ai::after { content: '\f5dc'; }
+:is(#expTimeline, #leadershipTimeline) .exp-dot.ico-data::after { content: '\f1c0'; }
+:is(#expTimeline, #leadershipTimeline) .exp-dot.ico-secretary::after { content: '\f46d'; }
+:is(#expTimeline, #leadershipTimeline) .exp-dot.ico-ambassador::after { content: '\f0a1'; }
+:is(#expTimeline, #leadershipTimeline) .exp-dot.ico-editor::after { content: '\f1ea'; }
+
+/* accent line that fills down as you scroll from one experience to the next */
+:is(#expTimeline, #leadershipTimeline)::after {
+  content: ''; position: absolute; left: 13px; top: 0; width: 2px;
+  height: var(--exp-progress); background: var(--accent);
+  box-shadow: 0 0 10px var(--accent); border-radius: 2px;
+  transition: height .5s cubic-bezier(.4,0,.2,1); pointer-events: none;
+}
+:is(#expTimeline, #leadershipTimeline).js-progress:not(.no-line)::after { opacity: 1; }
+:is(#expTimeline, #leadershipTimeline).js-progress .exp-item:not(.reached) .exp-dot { color: var(--text3); }
+:is(#expTimeline, #leadershipTimeline).js-progress .exp-item.reached .exp-dot { color: var(--accent); transform: scale(1.18); box-shadow: 0 0 12px var(--accent); }
+
+/* reveal when scrolled into view */
+.exp-item.anim-ready:not(.in-view) .exp-card,
+.exp-item.anim-ready:not(.in-view) .exp-dot { opacity: 0; }
+.exp-item.in-view .exp-card:not(.box-selected) { animation: expCardIn .85s cubic-bezier(.22,1,.36,1) var(--d, 0ms) backwards; }
+.exp-item.in-view .exp-dot { animation: expDotPop .8s cubic-bezier(.34,1.56,.64,1) var(--d, 0ms) backwards; }
+@keyframes expCardIn { from { opacity: 0; transform: translateX(34px) scale(.97); } to { opacity: 1; transform: none; } }
+@keyframes expDotPop { 0% { opacity: 0; transform: scale(0) rotate(-35deg); } 100% { opacity: 1; transform: scale(1) rotate(0); } }
+
+@media (prefers-reduced-motion: reduce) {
+  :is(#expTimeline, #leadershipTimeline)::after, :is(#expTimeline, #leadershipTimeline) .exp-dot { transition: none; }
+  .exp-item.in-view .exp-card, .exp-item.in-view .exp-dot { animation: none; }
+  .exp-item.anim-ready:not(.in-view) .exp-card, .exp-item.anim-ready:not(.in-view) .exp-dot { opacity: 1; }
+}
+>>>>>>> bead36a (Update portfolio website design and functionality)

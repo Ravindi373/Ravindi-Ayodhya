@@ -259,16 +259,33 @@
         <div class="sec-heading-line-left"></div>
         <div class="exp-timeline" id="expTimeline">
           <div class="exp-item">
-            <div class="exp-dot"></div>
+            <div class="exp-dot ico-ai"></div>
+            <div class="exp-card" onclick="toggleBoxSelect(this,'exp-card')">
+              <div class="exp-role"    data-editable contenteditable="false">Intern AI &amp; Data Engineer</div>
+              <div class="exp-company" data-editable contenteditable="false">Noritake Lanka Porcelain (Pvt) Limited</div>
+              <div class="exp-meta"    data-editable contenteditable="false">November 2026 – Present · On-Site</div>
+            </div>
+          </div>
+          <div class="exp-item">
+            <div class="exp-dot ico-data"></div>
             <div class="exp-card" onclick="toggleBoxSelect(this,'exp-card')">
               <div class="exp-role"    data-editable contenteditable="false">Intern Data Engineer</div>
               <div class="exp-company" data-editable contenteditable="false">Codezela Technologies (Pvt) Ltd.</div>
-              <div class="exp-meta"    data-editable contenteditable="false">March 2026 – September 2026 · Hybrid</div>
+              <div class="exp-meta"    data-editable contenteditable="false">March 2026 – October 2026 · Hybrid</div>
               <ul class="exp-desc-list" data-editable contenteditable="false">
                 <li>Assisted in the design, development, and maintenance of ETL pipelines and data infrastructure.</li>
                 <li>Performed data cleaning, preprocessing, and transformation to improve data quality and consistency.</li>
                 <li>Supported data processing tasks to prepare structured datasets for analysis and further use.</li>
               </ul>
+              <a href="#" class="exp-doc-btn" onclick="openServiceLetter(event)">
+                <svg class="pdf-ico" viewBox="0 0 28 28" aria-hidden="true">
+                  <path d="M6 2H16L24 10V26H6Z" fill="currentColor"/>
+                  <path class="pdf-gap" d="M16 2v8h8" fill="none" stroke-width="1.6"/>
+                  <rect class="pdf-gap" x="1.5" y="15" width="20" height="10" rx="2" fill="currentColor" stroke-width="2"/>
+                  <text class="pdf-txt" x="11.5" y="22.7" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="7.6" font-weight="800">PDF</text>
+                </svg>
+                Service Letter
+              </a>
             </div>
           </div>
         </div>
@@ -285,7 +302,7 @@
         <div class="sec-heading-line-left"></div>
         <div class="exp-timeline" id="leadershipTimeline">
           <div class="exp-item">
-            <div class="exp-dot"></div>
+            <div class="exp-dot ico-secretary"></div>
             <div class="exp-card" onclick="toggleBoxSelect(this,'exp-card')">
               <div class="exp-role"    data-editable contenteditable="false">Secretary</div>
               <div class="exp-company" data-editable contenteditable="false">IEEE Industry Applications Society of SLTC</div>
@@ -294,7 +311,7 @@
             </div>
           </div>
           <div class="exp-item">
-            <div class="exp-dot"></div>
+            <div class="exp-dot ico-ambassador"></div>
             <div class="exp-card" onclick="toggleBoxSelect(this,'exp-card')">
               <div class="exp-role"    data-editable contenteditable="false">Student Branch Ambassador of IEEEXtreme 19.0</div>
               <div class="exp-company" data-editable contenteditable="false">IEEE Student Branch of SLTC, IEEE Sri Lanka Section</div>
@@ -303,7 +320,7 @@
             </div>
           </div>
           <div class="exp-item">
-            <div class="exp-dot"></div>
+            <div class="exp-dot ico-editor"></div>
             <div class="exp-card" onclick="toggleBoxSelect(this,'exp-card')">
               <div class="exp-role"    data-editable contenteditable="false">Editorial Head - Sub Committee</div>
               <div class="exp-company" data-editable contenteditable="false">IEEE Industry Applications Society of SLTC</div>
@@ -325,27 +342,98 @@
         <div class="sec-heading-line"></div>
       </div>
 
-      <!-- Front-End -->
+      <!-- Data engineering -->
       <div class="skills-block">
-        <div class="skills-section-h">Front-End</div>
-        <div class="skill-chips" id="chips-frontend">
+        <div class="skills-section-h">Data engineering</div>
+        <div class="skill-chips" id="chips-dataeng">
+          <span class="skill-chip"><i class="fa-solid fa-database" style="color:#4EA8DE"></i> SQL<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="">MySQL<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="">SQLite<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="">MongoDB<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" alt="">Firebase<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><i class="fa-solid fa-shuffle" style="color:#7C9EFF"></i> ETL / ELT<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apacheairflow/apacheairflow-original.svg" alt="">Apache Airflow<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachespark/apachespark-original.svg" alt="">PySpark<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><i class="fa-solid fa-cubes" style="color:#FF694A"></i> dbt<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><i class="fa-solid fa-tower-broadcast" style="color:#7C9EFF"></i> Kafka<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><i class="fa-solid fa-warehouse" style="color:#F59E0B"></i> Data warehousing<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><i class="fa-solid fa-sitemap" style="color:#34D399"></i> Data modelling<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><i class="fa-solid fa-magnifying-glass-chart" style="color:#669DF6"></i> BigQuery<span class="del-chip" onclick="delChip(this)">✕</span></span>
+        </div>
+        <button class="add-skill-btn" onclick="addSkill('chips-dataeng')">+ Add</button>
+      </div>
+
+      <!-- AI and machine learning -->
+      <div class="skills-block" style="margin-top:1.5rem;">
+        <div class="skills-section-h">AI and machine learning</div>
+        <div class="skill-chips" id="chips-aiml">
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="">scikit-learn<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="">TensorFlow<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="">PyTorch<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><i class="fa-solid fa-flask" style="color:#0194E2"></i> MLflow<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="">FastAPI<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><i class="fa-solid fa-robot" style="color:#A78BFA"></i> LLMs and RAG<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><i class="fa-solid fa-link" style="color:#1C9C8C"></i> LangChain<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/huggingface/huggingface-original.svg" alt="">Hugging Face<span class="del-chip" onclick="delChip(this)">✕</span></span>
+        </div>
+        <button class="add-skill-btn" onclick="addSkill('chips-aiml')">+ Add</button>
+      </div>
+
+      <!-- Analytics and BI -->
+      <div class="skills-block" style="margin-top:1.5rem;">
+        <div class="skills-section-h">Analytics and BI</div>
+        <div class="skill-chips" id="chips-bi">
+          <span class="skill-chip"><i class="fa-solid fa-chart-column" style="color:#F2C811"></i> Power BI<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><i class="fa-solid fa-chart-simple" style="color:#E97627"></i> Tableau<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><i class="fa-solid fa-file-excel" style="color:#21A366"></i> Excel<span class="del-chip" onclick="delChip(this)">✕</span></span>
+        </div>
+        <button class="add-skill-btn" onclick="addSkill('chips-bi')">+ Add</button>
+      </div>
+
+      <!-- Programming -->
+      <div class="skills-block" style="margin-top:1.5rem;">
+        <div class="skills-section-h">Programming</div>
+        <div class="skill-chips" id="chips-programming">
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="">Python<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><i class="fa-solid fa-table" style="color:#E70488"></i> Pandas<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="">NumPy<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="">Java<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="">C#<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="">C<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="">TypeScript<span class="del-chip" onclick="delChip(this)">✕</span></span>
+        </div>
+        <button class="add-skill-btn" onclick="addSkill('chips-programming')">+ Add</button>
+      </div>
+
+      <!-- Cloud and DevOps -->
+      <div class="skills-block" style="margin-top:1.5rem;">
+        <div class="skills-section-h">Cloud and DevOps</div>
+        <div class="skill-chips" id="chips-cloud">
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="">GCP<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-plain.svg" alt="">AWS<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="">Docker<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="">Git<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="">GitHub Actions<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="skill-chip"><i class="fa-brands fa-linux" style="color:#FCC624"></i> Linux<span class="del-chip" onclick="delChip(this)">✕</span></span>
+        </div>
+        <button class="add-skill-btn" onclick="addSkill('chips-cloud')">+ Add</button>
+      </div>
+
+      <!-- Web and mobile -->
+      <div class="skills-block" style="margin-top:1.5rem;">
+        <div class="skills-section-h">Web and mobile</div>
+        <div class="skill-chips" id="chips-web">
           <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="">React<span class="del-chip" onclick="delChip(this)">✕</span></span>
           <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="">JavaScript<span class="del-chip" onclick="delChip(this)">✕</span></span>
           <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="">HTML<span class="del-chip" onclick="delChip(this)">✕</span></span>
           <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="">CSS<span class="del-chip" onclick="delChip(this)">✕</span></span>
           <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="">Bootstrap<span class="del-chip" onclick="delChip(this)">✕</span></span>
-        </div>
-        <button class="add-skill-btn" onclick="addSkill('chips-frontend')">+ Add</button>
-      </div>
-
-      <!-- Front-End Mobile -->
-      <div class="skills-block" style="margin-top:1.5rem;">
-        <div class="skills-section-h">Front-End Mobile</div>
-        <div class="skill-chips" id="chips-mobile">
           <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="">React Native<span class="del-chip" onclick="delChip(this)">✕</span></span>
           <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="">Flutter<span class="del-chip" onclick="delChip(this)">✕</span></span>
           <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="">Swift (iOS)<span class="del-chip" onclick="delChip(this)">✕</span></span>
           <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="">Android<span class="del-chip" onclick="delChip(this)">✕</span></span>
+<<<<<<< HEAD
         </div>
         <button class="add-skill-btn" onclick="addSkill('chips-mobile')">+ Add</button>
       </div>
@@ -383,20 +471,24 @@
           <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="">Git<span class="del-chip" onclick="delChip(this)">✕</span></span>
           <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="">GCP<span class="del-chip" onclick="delChip(this)">✕</span></span>
           <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-plain.svg" alt="">AWS<span class="del-chip" onclick="delChip(this)">✕</span></span>
+=======
+>>>>>>> bead36a (Update portfolio website design and functionality)
           <span class="skill-chip"><img class="skill-logo" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="">Figma<span class="del-chip" onclick="delChip(this)">✕</span></span>
         </div>
-        <button class="add-skill-btn" onclick="addSkill('chips-tech')">+ Add</button>
+        <button class="add-skill-btn" onclick="addSkill('chips-web')">+ Add</button>
       </div>
 
-      <!-- Soft Skills -->
-      <div class="skills-block" style="margin-top:2rem;">
-        <div class="skills-section-h">Soft Skills</div>
+      <!-- Soft skills -->
+      <div class="skills-block" style="margin-top:1.5rem;">
+        <div class="skills-section-h">Soft skills</div>
         <div class="soft-chips" id="chips-soft">
           <span class="soft-chip">Team Leadership<span class="del-chip" onclick="delChip(this)">✕</span></span>
           <span class="soft-chip">Good Team Player<span class="del-chip" onclick="delChip(this)">✕</span></span>
           <span class="soft-chip">Attention to Detail<span class="del-chip" onclick="delChip(this)">✕</span></span>
           <span class="soft-chip">Time Management<span class="del-chip" onclick="delChip(this)">✕</span></span>
           <span class="soft-chip">Creative Problem Solver<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="soft-chip">Data storytelling<span class="del-chip" onclick="delChip(this)">✕</span></span>
+          <span class="soft-chip">Technical documentation<span class="del-chip" onclick="delChip(this)">✕</span></span>
         </div>
         <button class="add-skill-btn" onclick="addSoftSkill()">+ Add</button>
       </div>
