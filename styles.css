@@ -1206,10 +1206,7 @@ input[type="button"],
 .del-chip,
 .edu-item,
 .exp-card,
-<<<<<<< HEAD
-=======
 .exp-doc-btn,
->>>>>>> bead36a (Update portfolio website design and functionality)
 .hamburger,
 .tab-btn,
 .theme-toggle,
@@ -1218,8 +1215,6 @@ body.admin-mode .img-zone { cursor: var(--cur-hand); }
 input, textarea, [contenteditable="true"] { cursor: text; }
 input[type="checkbox"], input[type="radio"], input[type="submit"], input[type="button"] { cursor: var(--cur-hand); }
 
-<<<<<<< HEAD
-=======
 
 /* ===== EXPERIENCE TIMELINE: icons + scroll animation ===== */
 :is(#expTimeline, #leadershipTimeline) { --exp-progress: 0px; }
@@ -1263,4 +1258,3 @@ input[type="checkbox"], input[type="radio"], input[type="submit"], input[type="b
   .exp-item.in-view .exp-card, .exp-item.in-view .exp-dot { animation: none; }
   .exp-item.anim-ready:not(.in-view) .exp-card, .exp-item.anim-ready:not(.in-view) .exp-dot { opacity: 1; }
 }
->>>>>>> bead36a (Update portfolio website design and functionality)
